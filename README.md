@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm yCosta 👋
 
-<!--
-**yCostaa/yCostaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at PUC Minas.
 
-Here are some ideas to get you started:
+## 💻 Currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C
+- Algorithms and Data Structures
+- Software Engineering
+- Computer Science fundamentals
+
+## 🚀 About me
+
+I'm a Computer Science student currently building my foundations in programming, algorithms, and problem solving.
+
+I'm using GitHub to document my progress, projects, and what I learn along the way.
