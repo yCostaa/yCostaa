@@ -1,4 +1,4 @@
-# Hi, I'm yCosta 👋
+# Hi, I'm Yan Costa 👋
 
 🎓 Computer Science student at PUC Minas.
 
